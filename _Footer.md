@@ -1,1 +1,1 @@
-![PMEL](http://intranet.pmel.noaa.gov/info/logos/images_logos/PMEL-text-only-FINAL.png)
+![](http://intranet.pmel.noaa.gov/info/logos/images_logos/PMEL-text-only-FINAL_sml.png)
